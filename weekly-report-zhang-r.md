@@ -1,4 +1,28 @@
 # Richard Zhang
+## November 23, 2026
+
+### Rose-bud-thorn
+
+#### 🌹
+* Finished editing my first video using Adobe Express (Edited the INGRES video). YAYYYY [Github Issue](https://github.com/BIDS/event-2026-11-13-CSalumni/issues/59)
+* Thanksgiving was fun running around Costco buying groceries and returning them the day after Thanksgiving 😂 + Also made Matcha Tiramisu
+
+ 
+#### 🌱
+* Looking forward to stopping by BIDS EOY event.
+* Looking forward to starting my first attempt on writing a blog for BIDS. [GitHub Issue](https://github.com/BIDS/cultural-analytics/issues/11)
+
+#### 🌵  
+* Had to make ladyfingers from scratch because I went to every grocery store in my area and they were all sold out of ladyfingers😓.
+
+
+### Activities / tasks
+* Finished the video editing and transcription and video bumper making for INGRES [Github Issue](https://github.com/BIDS/event-2026-11-13-CSalumni/issues/59) (3.5 hr)
+
+
+
+
+
 
 
 ## November 16, 2026
