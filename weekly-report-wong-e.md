@@ -1,6 +1,6 @@
 # Weekly Report, Edan Hongyi Wong
 
-## *Week of: 1 November 2026*
+## *Week ending: 6 November 2026*
 
 ### 🌹🌱🌵 Rose-bud-thorn
 
@@ -40,3 +40,102 @@
     - 50 Years of INGRES (6 hours)
     - HTF Setup Help? (~1 hour)
 * Otherwise pending
+
+## *Week ending: 13 November 2026*
+
+### 🌹🌱🌵 Rose-bud-thorn
+
+#### 🌹
+* Actually learned a lot at INGRES despite the chaos
+* Veterans Day was fairly relaxing
+
+#### 🌱
+* One more Midterm next week till I'm free!
+
+#### 🌵   
+* Chaotic INGRES
+* Still a ton of things on my plate; hoping to do a lot of catching up this weekend again lol
+
+### 🎉💬 Discussion
+
+#### Anyone/Anything you'd like to shoutout?
+* Everyone: Thanks for navigating a really messy event on Friday!
+
+#### Any issues you want to bring up?
+* None at this time
+
+### 🧾 Activities / Tasks
+
+#### What have I done *these two* week?
+* Cultural Analytics (3.5 hours)
+* 50 Years of INGRES (6 hours)
+* HTF Setup Help (~1 hour)
+* Video Editing Instructions, Help with OSPO Design, and other misc tasks (3 hours)
+
+#### What will I do next week?
+* Events:
+    - Salon on Math Research
+* Otherwise pending
+
+## *Week ending: 20 November 2026*
+
+### 🌹🌱🌵 Rose-bud-thorn
+
+#### 🌹
+* All midterms are finally done 🥳🥳🎉🎉
+
+#### 🌱
+* Thanksgiving break is next week!!!
+
+#### 🌵   
+* Still a ton of things on my plate; hoping to do a lot of catching up this weekend and over break
+
+### 🎉💬 Discussion
+
+#### Anyone/Anything you'd like to shoutout?
+* Everyone: Thanks for all your hard work as usual!
+
+#### Any issues you want to bring up?
+* None at this time
+
+### 🧾 Activities / Tasks
+
+#### What have I done this week?
+* Salon Help (3 hours)
+* [QuantStack Blog Post and Video](https://github.com/BIDS/interns/issues/233) (~6 hours)
+* GitHub Organization, Video Editing Instructions, Meetings, and other misc tasks (2 hours) 
+
+#### What will I do next week?
+* Keep working on QuantStack
+
+## *Week ending: 27 November 2026*
+
+### 🌹🌱🌵 Rose-bud-thorn
+
+#### 🌹
+* All midterms are finally done (will probably ride this high for a while)
+
+#### 🌱
+* Can't wait for a nice and relaxing Thanksgiving break
+* Everything QuantStack should be done soon
+
+#### 🌵   
+* Big Game was ugly (+ I'm a Michigan fan too so that was kind of a double whammy)
+* Will probably have to keep catching up on stuff until finals lol
+
+### 🎉💬 Discussion
+
+#### Anyone/Anything you'd like to shoutout?
+* JK: Thanks for accomodating my shifting schedules while I deal with a bunch of work for another role
+* GK: For a ton of awesome work on QuantStack, really helped me write my first (half-)blog here
+
+#### Any issues you want to bring up?
+* None at this time
+
+### 🧾 Activities / Tasks
+
+#### What have I done this week?
+* [QuantStack Video and Blog](https://github.com/BIDS/interns/issues/233) (5.5 hours)
+
+#### What will I do next week?
+* Finish QuantStack video editing (see above)
