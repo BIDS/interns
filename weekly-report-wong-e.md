@@ -66,7 +66,7 @@
 
 ### 🧾 Activities / Tasks
 
-#### What have I done *these two* week?
+#### What have I done this week?
 * Cultural Analytics (3.5 hours)
 * 50 Years of INGRES (6 hours)
 * HTF Setup Help (~1 hour)
@@ -93,7 +93,7 @@
 ### 🎉💬 Discussion
 
 #### Anyone/Anything you'd like to shoutout?
-* Everyone: Thanks for all your hard work as usual!
+* RZ: Thanks for accomodating as I figure out how to hand off video editing tasks
 
 #### Any issues you want to bring up?
 * None at this time
@@ -139,3 +139,35 @@
 
 #### What will I do next week?
 * Finish QuantStack video editing (see above)
+
+## *Week ending: 4 December 2026*
+
+### 🌹🌱🌵 Rose-bud-thorn
+
+#### 🌹
+* Cannot believe it's the last day of school
+
+#### 🌱
+* It will feel good to be home
+
+#### 🌵   
+* Surprisingly swamped with projects 
+* Will probably have to keep catching up on stuff until finals lol
+
+### 🎉💬 Discussion
+
+#### Anyone/Anything you'd like to shoutout?
+* RZ: For some great work with the INGRES video + notes, really helped me get out this blog post in record time
+
+#### Any issues you want to bring up?
+* Schedule over the next two weeks?
+
+### 🧾 Activities / Tasks
+
+#### What have I done this week?
+* Finished up [QuantStack Blog and Video](https://github.com/BIDS/interns/issues/233), including the transcript and header photo (2.5 hours)
+* Wrote the shorter [INGRES Blog](https://github.com/BIDS/event-2026-11-13-CSalumni/issues/57) (3 hours)
+* [Video Editing Instructions](https://github.com/BIDS/interns/issues/228), Weekly Reports, other miscellaneous work (1 hour)
+
+#### What will I do next week?
+* we will see :)
