@@ -1,4 +1,30 @@
 # Richard Zhang
+
+
+## November 30, 2026
+
+### Rose-bud-thorn
+
+#### 🌹
+* While watching the Meredith Martin and Wouter Haverals cultural analytics video on their database work and analysis on the PPA. 
+
+ 
+#### 🌱
+* Looking forward to continuing to condense the GitHub Project management event template.
+
+#### 🌵  
+* I did not realize how long it would take to take notes and watch the cultural analytics video to have an idea to write the blog for.
+
+
+### Activities / tasks
+* Taking notes on the cultural analytics video to form ideas to write the blog (Added my notes in comments in the Github Issue)[Github Issue](https://github.com/BIDS/events-cultural-analytics/issues/11) (2.5 hr)
+* Worked on the Github Project Management event template. Have condensed the "Develop the Event Scope" section and part of the budget section. [GitHub Issue](https://github.com/orgs/BIDS/projects/47) (2 hr)
+
+
+
+
+
+
 ## November 23, 2026
 
 ### Rose-bud-thorn
