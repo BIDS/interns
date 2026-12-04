@@ -31,5 +31,5 @@
 * Finish Event Badge-Making Markdown
 * Finish Website Updates
   
-* #### Additional Comments?
+#### Additional Comments?
 * None!
