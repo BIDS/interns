@@ -1,5 +1,41 @@
 # Weekly Report, Edan Hongyi Wong
 
+## *Week ending: 11 December 2026*
+
+### 🌹🌱🌵 Rose-bud-thorn
+
+#### 🌹
+* Everything is ramping down, so I'm feeling less stressed (except for finals)
+* Did a bunch of fun things this week
+
+#### 🌱
+* Can't wait to be done with school
+
+#### 🌵   
+* Studying for finals is hard
+
+### 🎉💬 Discussion
+
+#### Anyone/Anything you'd like to shoutout?
+* KW, LWH, SVDW: Thanks for extensively reviewing OS4LS! Really helped me flesh out the blog post.
+* HZ: Thank you so much for everything this semester, and best of luck wherever you may end up!
+* All: Thanks for a great semester and have an awesome holiday season!
+
+#### Any issues you want to bring up?
+* Nope
+
+### 🧾 Activities / Tasks
+
+#### What have I done this week?
+* Wrote and revised [scikit-image OS4LS blog post](https://github.com/BIDS/interns/issues/242) (4 hours)
+* Wrote the [INGRES Social Media Post](https://github.com/BIDS/event-2026-11-13-CSalumni/issues/57) (1 hour)
+* Worked with HZ on [CRM stuff](https://github.com/BIDS/interns/issues/252) (1 hour) 
+
+#### What will I do next week?
+* nothing, hopefully
+
+# Weekly Report, Edan Hongyi Wong
+
 ## *Week ending: 4 December 2026*
 
 ### 🌹🌱🌵 Rose-bud-thorn
