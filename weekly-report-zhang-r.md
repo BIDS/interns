@@ -1,6 +1,27 @@
 # Richard Zhang
 
 
+## December 7, 2026
+
+### Rose-bud-thorn
+
+#### 🌹
+* Started my internship for the city of San Jose this week.
+* It was interesting learning about the CRM system from Hazel. 
+
+ 
+#### 🌱
+* Looking forward to continuing to condense the GitHub Project management event template.
+* Looking forward to finishing my finals next week
+
+#### 🌵  
+* There are so many tasks on the events template then I thought there were. :/
+
+
+### Activities / tasks
+* Worked on the Github Project Management event template. Have condensed the "Venue" section. [GitHub Issue](https://github.com/orgs/BIDS/projects/47) (1 hr)
+
+
 ## November 30, 2026
 
 ### Rose-bud-thorn
